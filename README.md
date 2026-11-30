@@ -1,4 +1,4 @@
-# NLC Herbal - Healthcare & Ayurvedic E-Commerce Platform
+#  - Healthcare & Ayurvedic E-Commerce Platform
 
 A modern, full-stack Next.js web application for **NLC Herbal (Natural Life Care Centre)**, offering Ayurvedic doctor consultations, herbal product shopping, interactive dosha/wellness journals, and appointment booking.
 
